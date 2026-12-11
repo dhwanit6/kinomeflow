@@ -24,8 +24,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build Python extension & run bare-metal smoke benchmark
+      - name: Build Python extension and run smoke benchmark
         run: |
           python -m pip install --upgrade pip maturin polars
-          maturin develop --release
+          python -m pip install --no-build-isolation .
           python benchmarks/bench_human_kinome.py
