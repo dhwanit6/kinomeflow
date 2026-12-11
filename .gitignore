@@ -1,0 +1,40 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Python environments, caches & compiled extensions
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dylib
+*.dll
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Raw, cached & compiled biological datasets (never commit CC BY-NC AFK data or large binaries)
+data/
+*.kflw
+*.jsonl
+*.parquet
+*.zip
+*.gz
+*.xlsx
+*.tsv
+*.csv
+*.rds
+*.Rds
+
+# Editor & OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.pdb
+*.lib
+*.exp

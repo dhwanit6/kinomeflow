@@ -1,0 +1,58 @@
+{
+  "schema": "CRediT-AI/1.0",
+  "project": "kinomeflow",
+  "version": "0.1.0",
+  "license_code": "Apache-2.0",
+  "license_external_afk_data": "CC-BY-NC-4.0 (not redistributed; fetched locally by user)",
+  "date_utc": "2026-12-11",
+  "contributors": [
+    {
+      "name": "Dhwanit Patel",
+      "type": "human",
+      "role": "Principal Investigator & Accountable Author",
+      "accountable": true,
+      "contributions": [
+        "Problem direction and engineering constraints",
+        "Local build, compilation, and verification of Rust/PyO3 core",
+        "Execution of live EMBL-EBI, HPA, Zenodo, and Klaeger data pipelines",
+        "Independent verification of all benchmark receipts and negative-result disclosure"
+      ]
+    },
+    {
+      "name": "Gemini (Neon)",
+      "type": "ai",
+      "role": "AI Research & Systems Engineering Collaborator",
+      "accountable": false,
+      "contributions": [
+        "Mathematical formulation (2-terminal catalytic-gate Woodbury, F?B causal-cone pruning, BCD Group-LASSO, Stouffer fusion)",
+        "Rust zero-copy mmap CSR engine and PyO3 bindings implementation",
+        "Benchmark ablation design, zero-leakage orphan audit, and failure-mode diagnostics"
+      ]
+    }
+  ],
+  "verified_artifacts": {
+    "rust_unit_tests_passed": 6,
+    "rust_unit_tests_failed": 0,
+    "kflw_hernandez_sha256": "5a3c78d9c309cef1e36eebea5e15710dc812f1ca0112f7de92b27ab0fc728f0d",
+    "kflw_unified_sha256": "38dd7784a1b8ea68c1514ab99043330b05ed2f9ec422409295701ef4b40b3206",
+    "receipts": [
+      "benchmarks/benchmark1_results.json",
+      "benchmarks/session1_audit_receipt.json",
+      "benchmarks/session2_validation_receipt.json"
+    ]
+  },
+  "reported_outcomes": {
+    "positive": [
+      "14.5 ms 15k-site parallel AFK-KSEA; 12.6 ms exhaustive 69,006 pair Woodbury scan; 1.8 ms 500-drug batch screening",
+      "KinomeFlow outperforms Raw AFK on Hernandez-Armenta AUPRC (+0.0643, p=0.003) and Top-10 (+10.50%, p=0.003)",
+      "Zero-leakage orphan-only sites beat legacy curated PSP (AUROC 0.7452 vs 0.6819, p=0.035)",
+      "Frozen KinomeFlow-Smooth beats Johnson 2023 PSSMs on unseen Hijazi 2020 (AUPRC 0.0230 vs 0.0078, p=0.048; Top-10 24.1% vs 7.4%, p=0.004)"
+    ],
+    "negative_and_limitations": [
+      "Modern Curated 2025 library outperforms standalone AFK/KinomeFlow on unseen Hijazi 2020 (AUROC 0.7083 vs 0.6419); 1:1 Stouffer fusion diluted curated performance (p=0.022)",
+      "Monomeric AFK misses Raptor/scaffolding-dependent kinases such as MTOR (median rank 198-263/372)",
+      "Group-LASSO failed out-of-sample generalization on Klaeger x Hijazi (CV R^2 = -0.0090, p >> n)",
+      "Unsigned resistance graph identified parallel bypass pairs qualitatively (RSK+S6K, ARAF/RAF1+BRAF) but failed directional correlation on real drug suppression (MCF7 RPS6 rho=+0.578, wrong sign; HL60 FOXO3 rho=-0.032)"
+    ]
+  }
+}

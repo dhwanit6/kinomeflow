@@ -1,0 +1,688 @@
+{
+  "kflw_sha256": "38dd7784a1b8ea68c1514ab99043330b05ed2f9ec422409295701ef4b40b3206",
+  "hijazi_unseen_part1": {
+    "1_Curated_2025": {
+      "n_pairs": 54,
+      "covered": 45,
+      "auroc": 0.7083,
+      "auprc": 0.0956,
+      "macro_auroc": 0.7001,
+      "med_rk": 30.0,
+      "top5": 20.37,
+      "top10": 31.48
+    },
+    "2_NetworKIN_3.1": {
+      "n_pairs": 54,
+      "covered": 38,
+      "auroc": 0.5689,
+      "auprc": 0.0091,
+      "macro_auroc": 0.5973,
+      "med_rk": 179.0,
+      "top5": 5.56,
+      "top10": 18.52
+    },
+    "3_KinaseLib_PSSM_Top5%": {
+      "n_pairs": 54,
+      "covered": 54,
+      "auroc": 0.5392,
+      "auprc": 0.0078,
+      "macro_auroc": 0.5176,
+      "med_rk": 167.0,
+      "top5": 7.41,
+      "top10": 7.41
+    },
+    "4_KinaseLib_PSSM_Top10%": {
+      "n_pairs": 54,
+      "covered": 54,
+      "auroc": 0.5221,
+      "auprc": 0.0061,
+      "macro_auroc": 0.5056,
+      "med_rk": 178.5,
+      "top5": 3.7,
+      "top10": 5.56
+    },
+    "5_AFK_Raw_p10_T0": {
+      "n_pairs": 54,
+      "covered": 54,
+      "auroc": 0.6167,
+      "auprc": 0.0126,
+      "macro_auroc": 0.65,
+      "med_rk": 104.5,
+      "top5": 12.96,
+      "top10": 16.67
+    },
+    "6_KF_Precision_Frozen": {
+      "n_pairs": 54,
+      "covered": 44,
+      "auroc": 0.6266,
+      "auprc": 0.0176,
+      "macro_auroc": 0.6213,
+      "med_rk": 40.5,
+      "top5": 22.22,
+      "top10": 22.22
+    },
+    "7_KF_Smooth_Frozen": {
+      "n_pairs": 54,
+      "covered": 49,
+      "auroc": 0.6419,
+      "auprc": 0.023,
+      "macro_auroc": 0.6639,
+      "med_rk": 64.5,
+      "top5": 18.52,
+      "top10": 24.07
+    },
+    "8_KF_OrphanOnly_Smooth": {
+      "n_pairs": 54,
+      "covered": 49,
+      "auroc": 0.6264,
+      "auprc": 0.0101,
+      "macro_auroc": 0.6373,
+      "med_rk": 68.5,
+      "top5": 11.11,
+      "top10": 14.81
+    },
+    "9_Stouffer_Hybrid_Prec": {
+      "n_pairs": 54,
+      "covered": 49,
+      "auroc": 0.6399,
+      "auprc": 0.0874,
+      "macro_auroc": 0.6498,
+      "med_rk": 46.5,
+      "top5": 27.78,
+      "top10": 31.48
+    },
+    "10_Stouffer_Hybrid_Smooth": {
+      "n_pairs": 54,
+      "covered": 51,
+      "auroc": 0.669,
+      "auprc": 0.0731,
+      "macro_auroc": 0.6829,
+      "med_rk": 67.5,
+      "top5": 24.07,
+      "top10": 27.78
+    }
+  },
+  "hijazi_paired_bootstrap": {
+    "KF_Smooth_vs_KinaseLib_Top5%": {
+      "delta_auroc": {
+        "mean_diff": 0.1014,
+        "ci95": [
+          -0.0054,
+          0.2071
+        ],
+        "p_two_sided": 0.06097
+      },
+      "delta_auprc": {
+        "mean_diff": 0.0173,
+        "ci95": [
+          0.0001,
+          0.0452
+        ],
+        "p_two_sided": 0.04798
+      },
+      "delta_top10_pct": {
+        "mean_diff": 16.7667,
+        "ci95": [
+          5.5556,
+          27.7778
+        ],
+        "p_two_sided": 0.004
+      },
+      "delta_med_rank": {
+        "mean_diff": -85.7537,
+        "ci95": [
+          -164.5125,
+          -2.0
+        ],
+        "p_two_sided": 0.04898
+      }
+    },
+    "KF_Precision_vs_KinaseLib_Top5%": {
+      "delta_auroc": {
+        "mean_diff": 0.0864,
+        "ci95": [
+          -0.0098,
+          0.1814
+        ],
+        "p_two_sided": 0.07996
+      },
+      "delta_auprc": {
+        "mean_diff": 0.0118,
+        "ci95": [
+          -0.0007,
+          0.03
+        ],
+        "p_two_sided": 0.06197
+      },
+      "delta_top10_pct": {
+        "mean_diff": 14.9778,
+        "ci95": [
+          3.7037,
+          25.9722
+        ],
+        "p_two_sided": 0.01499
+      },
+      "delta_med_rank": {
+        "mean_diff": -84.4946,
+        "ci95": [
+          -171.5125,
+          56.0125
+        ],
+        "p_two_sided": 0.17591
+      }
+    },
+    "KF_Smooth_vs_AFK_Raw": {
+      "delta_auroc": {
+        "mean_diff": 0.0249,
+        "ci95": [
+          -0.0305,
+          0.0863
+        ],
+        "p_two_sided": 0.4088
+      },
+      "delta_auprc": {
+        "mean_diff": 0.0104,
+        "ci95": [
+          -0.0044,
+          0.0308
+        ],
+        "p_two_sided": 0.15392
+      },
+      "delta_top10_pct": {
+        "mean_diff": 7.4343,
+        "ci95": [
+          0.0,
+          16.6667
+        ],
+        "p_two_sided": 0.13093
+      },
+      "delta_med_rank": {
+        "mean_diff": -29.2737,
+        "ci95": [
+          -96.5125,
+          20.0125
+        ],
+        "p_two_sided": 0.24388
+      }
+    },
+    "Hybrid_Smooth_vs_Curated_2025": {
+      "delta_auroc": {
+        "mean_diff": -0.04,
+        "ci95": [
+          -0.1145,
+          0.0307
+        ],
+        "p_two_sided": 0.27986
+      },
+      "delta_auprc": {
+        "mean_diff": -0.021,
+        "ci95": [
+          -0.0618,
+          0.0138
+        ],
+        "p_two_sided": 0.23688
+      },
+      "delta_top10_pct": {
+        "mean_diff": -3.5722,
+        "ci95": [
+          -12.963,
+          5.5556
+        ],
+        "p_two_sided": 0.55472
+      },
+      "delta_med_rank": {
+        "mean_diff": 36.794,
+        "ci95": [
+          6.0,
+          71.0
+        ],
+        "p_two_sided": 0.04198
+      }
+    },
+    "Hybrid_Prec_vs_Curated_2025": {
+      "delta_auroc": {
+        "mean_diff": -0.0692,
+        "ci95": [
+          -0.1388,
+          -0.0088
+        ],
+        "p_two_sided": 0.02199
+      },
+      "delta_auprc": {
+        "mean_diff": -0.0105,
+        "ci95": [
+          -0.0425,
+          0.0174
+        ],
+        "p_two_sided": 0.47476
+      },
+      "delta_top10_pct": {
+        "mean_diff": 0.0565,
+        "ci95": [
+          -7.4074,
+          7.4074
+        ],
+        "p_two_sided": 1.0
+      },
+      "delta_med_rank": {
+        "mean_diff": 24.3543,
+        "ci95": [
+          -2.0,
+          136.0
+        ],
+        "p_two_sided": 0.07496
+      }
+    },
+    "KF_OrphanOnly_vs_KinaseLib_Top5%": {
+      "delta_auroc": {
+        "mean_diff": 0.0864,
+        "ci95": [
+          -0.0206,
+          0.1967
+        ],
+        "p_two_sided": 0.11694
+      },
+      "delta_auprc": {
+        "mean_diff": 0.0032,
+        "ci95": [
+          -0.0055,
+          0.0127
+        ],
+        "p_two_sided": 0.46177
+      },
+      "delta_top10_pct": {
+        "mean_diff": 7.4407,
+        "ci95": [
+          0.0,
+          16.6667
+        ],
+        "p_two_sided": 0.12394
+      },
+      "delta_med_rank": {
+        "mean_diff": -81.1933,
+        "ci95": [
+          -159.5125,
+          9.5062
+        ],
+        "p_two_sided": 0.08196
+      }
+    }
+  },
+  "runtimes_ms_hijazi": {
+    "afk_raw": 940.1,
+    "kf_precision": 478.5,
+    "kf_smooth": 759.2
+  },
+  "group_lasso_real_part2": {
+    "n_experiments": 40,
+    "n_active_kinases": 166,
+    "target_pathways": [
+      "AKT1",
+      "MAPK1",
+      "CDK1",
+      "PLK1",
+      "AURKA",
+      "RPS6KB1",
+      "GSK3B",
+      "CSNK2A1"
+    ],
+    "runtime_ms": 772.01,
+    "cv_mse": 1.009,
+    "cv_r2": -0.009,
+    "null_cv_mse_mean": 1.0572,
+    "null_cv_mse_std": 0.0205,
+    "empirical_p_value": 0.0199,
+    "top_deconvolved_kinases": [
+      {
+        "kinase": "PRKACB",
+        "l2_norm": 1.1406,
+        "dominant_pathway": "AURKA",
+        "dominant_weight": -0.5885
+      },
+      {
+        "kinase": "CDK2",
+        "l2_norm": 1.1246,
+        "dominant_pathway": "CDK1",
+        "dominant_weight": -0.6944
+      },
+      {
+        "kinase": "MAP3K20",
+        "l2_norm": 0.9713,
+        "dominant_pathway": "RPS6KB1",
+        "dominant_weight": 0.7221
+      },
+      {
+        "kinase": "TNK2",
+        "l2_norm": 0.9293,
+        "dominant_pathway": "RPS6KB1",
+        "dominant_weight": 0.5747
+      },
+      {
+        "kinase": "AKT2",
+        "l2_norm": 0.8416,
+        "dominant_pathway": "CSNK2A1",
+        "dominant_weight": 0.6311
+      },
+      {
+        "kinase": "AKT1",
+        "l2_norm": 0.7613,
+        "dominant_pathway": "CSNK2A1",
+        "dominant_weight": 0.5868
+      },
+      {
+        "kinase": "LATS1",
+        "l2_norm": 0.6612,
+        "dominant_pathway": "AURKA",
+        "dominant_weight": -0.4045
+      },
+      {
+        "kinase": "GSK3A",
+        "l2_norm": 0.3148,
+        "dominant_pathway": "CDK1",
+        "dominant_weight": -0.2638
+      },
+      {
+        "kinase": "PAK4",
+        "l2_norm": 0.0925,
+        "dominant_pathway": "AURKA",
+        "dominant_weight": -0.0641
+      },
+      {
+        "kinase": "RET",
+        "l2_norm": 0.0879,
+        "dominant_pathway": "CDK1",
+        "dominant_weight": 0.0543
+      }
+    ]
+  },
+  "woodbury_circuits_part3": [
+    {
+      "circuit": "MCF7_PDPK1_to_RPS6",
+      "context": "cell:mcf-7",
+      "build_ms": 77.86,
+      "receipt": {
+        "kflw_sha256": "38dd7784a1b8ea68c1514ab99043330b05ed2f9ec422409295701ef4b40b3206",
+        "source_node": 413,
+        "target_node": 2609,
+        "component_nodes": 303,
+        "active_kinase_gates": 151,
+        "solver_used": "exact_dense_cholesky_f64",
+        "max_solver_residual": 1e-15,
+        "baseline_r_eff": 0.3695927318190125
+      },
+      "top_single_targets": [
+        {
+          "kinase": "PDPK1",
+          "rel_jump": 0.5989
+        },
+        {
+          "kinase": "RPS6KB2",
+          "rel_jump": 0.0833
+        },
+        {
+          "kinase": "RPS6KA1",
+          "rel_jump": 0.0405
+        },
+        {
+          "kinase": "RPS6KA3",
+          "rel_jump": 0.0237
+        },
+        {
+          "kinase": "MELK",
+          "rel_jump": 0.0057
+        }
+      ],
+      "top_2kinase_bypasses": [
+        {
+          "pair": "PDPK1+MELK",
+          "synergy": 0.01414,
+          "is_cut_set": false
+        },
+        {
+          "pair": "RPS6KA1+RPS6KB2",
+          "synergy": 0.00471,
+          "is_cut_set": false
+        },
+        {
+          "pair": "RPS6KA3+RPS6KB2",
+          "synergy": 0.00296,
+          "is_cut_set": false
+        },
+        {
+          "pair": "PDPK1+MAP3K1",
+          "synergy": 0.00215,
+          "is_cut_set": false
+        },
+        {
+          "pair": "RPS6KA3+RPS6KA1",
+          "synergy": 0.00171,
+          "is_cut_set": false
+        }
+      ],
+      "top_klaeger_drugs": [
+        {
+          "drug": "ots167",
+          "active_targets": 99,
+          "rel_jump": 0.0318
+        },
+        {
+          "drug": "pf3758309",
+          "active_targets": 99,
+          "rel_jump": 0.0273
+        },
+        {
+          "drug": "at9283",
+          "active_targets": 99,
+          "rel_jump": 0.0257
+        },
+        {
+          "drug": "bi847325",
+          "active_targets": 99,
+          "rel_jump": 0.0111
+        },
+        {
+          "drug": "gsk690693",
+          "active_targets": 99,
+          "rel_jump": 0.0083
+        }
+      ],
+      "hijazi_validation": {
+        "n_drugs": 20,
+        "spearman_rho_vs_measured_phospho": 0.5783,
+        "p_value": 0.00756
+      }
+    },
+    {
+      "circuit": "MCF7_BRAF_to_RB1",
+      "context": "cell:mcf-7",
+      "build_ms": 42.28,
+      "receipt": {
+        "kflw_sha256": "38dd7784a1b8ea68c1514ab99043330b05ed2f9ec422409295701ef4b40b3206",
+        "source_node": 1450,
+        "target_node": 1153,
+        "component_nodes": 301,
+        "active_kinase_gates": 150,
+        "solver_used": "exact_dense_cholesky_f64",
+        "max_solver_residual": 1e-15,
+        "baseline_r_eff": 0.19683825531222876
+      },
+      "top_single_targets": [
+        {
+          "kinase": "BRAF",
+          "rel_jump": 0.1273
+        },
+        {
+          "kinase": "MTOR",
+          "rel_jump": 0.009
+        },
+        {
+          "kinase": "RAF1",
+          "rel_jump": 0.0088
+        },
+        {
+          "kinase": "MAP2K2",
+          "rel_jump": 0.0047
+        },
+        {
+          "kinase": "CDK6",
+          "rel_jump": 0.0037
+        }
+      ],
+      "top_2kinase_bypasses": [
+        {
+          "pair": "ARAF+BRAF",
+          "synergy": 0.0021,
+          "is_cut_set": false
+        },
+        {
+          "pair": "RAF1+BRAF",
+          "synergy": 0.00144,
+          "is_cut_set": false
+        },
+        {
+          "pair": "BRAF+MAP2K2",
+          "synergy": 0.00131,
+          "is_cut_set": false
+        },
+        {
+          "pair": "BRAF+MAP2K1",
+          "synergy": 0.00119,
+          "is_cut_set": false
+        },
+        {
+          "pair": "BRAF+MTOR",
+          "synergy": 0.00075,
+          "is_cut_set": false
+        }
+      ],
+      "top_klaeger_drugs": [
+        {
+          "drug": "tg100572",
+          "active_targets": 99,
+          "rel_jump": 0.1257
+        },
+        {
+          "drug": "dabrafenib",
+          "active_targets": 99,
+          "rel_jump": 0.1241
+        },
+        {
+          "drug": "encorafenib",
+          "active_targets": 99,
+          "rel_jump": 0.0741
+        },
+        {
+          "drug": "bafetinib",
+          "active_targets": 99,
+          "rel_jump": 0.0171
+        },
+        {
+          "drug": "ponatinib",
+          "active_targets": 99,
+          "rel_jump": 0.0166
+        }
+      ],
+      "hijazi_validation": {
+        "n_drugs": 20,
+        "spearman_rho_vs_measured_phospho": 0.3148,
+        "p_value": 0.17648
+      }
+    },
+    {
+      "circuit": "HL60_PDPK1_to_FOXO3",
+      "context": "cell:hl-60",
+      "build_ms": 37.07,
+      "receipt": {
+        "kflw_sha256": "38dd7784a1b8ea68c1514ab99043330b05ed2f9ec422409295701ef4b40b3206",
+        "source_node": 413,
+        "target_node": 497,
+        "component_nodes": 271,
+        "active_kinase_gates": 135,
+        "solver_used": "exact_dense_cholesky_f64",
+        "max_solver_residual": 1e-15,
+        "baseline_r_eff": 0.25480069260375326
+      },
+      "top_single_targets": [
+        {
+          "kinase": "PDPK1",
+          "rel_jump": 0.8342
+        },
+        {
+          "kinase": "MELK",
+          "rel_jump": 0.0099
+        },
+        {
+          "kinase": "PRKACB",
+          "rel_jump": 0.0053
+        },
+        {
+          "kinase": "STK11",
+          "rel_jump": 0.0027
+        },
+        {
+          "kinase": "MAP3K1",
+          "rel_jump": 0.0025
+        }
+      ],
+      "top_2kinase_bypasses": [
+        {
+          "pair": "PDPK1+MELK",
+          "synergy": 0.01604,
+          "is_cut_set": false
+        },
+        {
+          "pair": "PDPK1+STK11",
+          "synergy": 0.00227,
+          "is_cut_set": false
+        },
+        {
+          "pair": "PDPK1+MAP3K1",
+          "synergy": 0.00217,
+          "is_cut_set": false
+        },
+        {
+          "pair": "PRKACB+STK11",
+          "synergy": 0.00012,
+          "is_cut_set": false
+        },
+        {
+          "pair": "PRKAA1+STK11",
+          "synergy": 0.00011,
+          "is_cut_set": false
+        }
+      ],
+      "top_klaeger_drugs": [
+        {
+          "drug": "pf3758309",
+          "active_targets": 96,
+          "rel_jump": 0.012
+        },
+        {
+          "drug": "ots167",
+          "active_targets": 96,
+          "rel_jump": 0.0113
+        },
+        {
+          "drug": "k252a",
+          "active_targets": 96,
+          "rel_jump": 0.0077
+        },
+        {
+          "drug": "nintedanib",
+          "active_targets": 96,
+          "rel_jump": 0.0075
+        },
+        {
+          "drug": "lestaurtinib",
+          "active_targets": 96,
+          "rel_jump": 0.0057
+        }
+      ],
+      "hijazi_validation": {
+        "n_drugs": 20,
+        "spearman_rho_vs_measured_phospho": -0.0316,
+        "p_value": 0.8947
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "kflw_sha256": "5a3c78d9c309cef1e36eebea5e15710dc812f1ca0112f7de92b27ab0fc728f0d",
+  "runtimes_ms": {
+    "curated_python": 139.0,
+    "afk_raw_rust": 1691.3,
+    "afk_abstention_rust": 1795.3,
+    "afk_medhigh_rust": 1773.9,
+    "kinomeflow_coloc_rust": 1772.0
+  },
+  "serthr_results": {
+    "1_Curated_PSP_OmniPath": {
+      "n_pairs": 150,
+      "covered_pairs": 78,
+      "full_auroc": 0.6819,
+      "full_auprc": 0.125,
+      "bal_median_auroc": 0.6822,
+      "bal_median_auprc": 0.7073,
+      "median_rank": 183.8,
+      "top5_rate": 0.3067,
+      "top10_rate": 0.36
+    },
+    "2_AFK_Raw_AllTiers": {
+      "n_pairs": 150,
+      "covered_pairs": 150,
+      "full_auroc": 0.7665,
+      "full_auprc": 0.0788,
+      "bal_median_auroc": 0.7668,
+      "bal_median_auprc": 0.8122,
+      "median_rank": 34.0,
+      "top5_rate": 0.2533,
+      "top10_rate": 0.3267
+    },
+    "3_AFK_Abstention_T1+": {
+      "n_pairs": 150,
+      "covered_pairs": 150,
+      "full_auroc": 0.7665,
+      "full_auprc": 0.0789,
+      "bal_median_auroc": 0.767,
+      "bal_median_auprc": 0.8123,
+      "median_rank": 34.0,
+      "top5_rate": 0.2533,
+      "top10_rate": 0.3267
+    },
+    "4_AFK_MedHigh_T2+": {
+      "n_pairs": 150,
+      "covered_pairs": 149,
+      "full_auroc": 0.7613,
+      "full_auprc": 0.0752,
+      "bal_median_auroc": 0.7617,
+      "bal_median_auprc": 0.8102,
+      "median_rank": 33.0,
+      "top5_rate": 0.2533,
+      "top10_rate": 0.32
+    },
+    "5_KinomeFlow_Coloc_T1+": {
+      "n_pairs": 150,
+      "covered_pairs": 149,
+      "full_auroc": 0.76,
+      "full_auprc": 0.0848,
+      "bal_median_auroc": 0.7604,
+      "bal_median_auprc": 0.812,
+      "median_rank": 33.0,
+      "top5_rate": 0.2667,
+      "top10_rate": 0.3267
+    },
+    "6_Hybrid_Curated+KF": {
+      "n_pairs": 150,
+      "covered_pairs": 149,
+      "full_auroc": 0.7663,
+      "full_auprc": 0.0401,
+      "bal_median_auroc": 0.7668,
+      "bal_median_auprc": 0.8052,
+      "median_rank": 30.0,
+      "top5_rate": 0.1467,
+      "top10_rate": 0.2267
+    }
+  },
+  "sparse_vs_well_studied": {
+    "Sparse_Kinases": {
+      "1_Curated_PSP_OmniPath": {
+        "n_pairs": 54,
+        "covered_pairs": 2,
+        "full_auroc": 0.51,
+        "full_auprc": 0.0063,
+        "bal_median_auroc": 0.5093,
+        "bal_median_auprc": 0.5185,
+        "median_rank": 192.0,
+        "top5_rate": 0.037,
+        "top10_rate": 0.037
+      },
+      "2_AFK_Raw_AllTiers": {
+        "n_pairs": 54,
+        "covered_pairs": 54,
+        "full_auroc": 0.7025,
+        "full_auprc": 0.012,
+        "bal_median_auroc": 0.7051,
+        "bal_median_auprc": 0.6746,
+        "median_rank": 77.0,
+        "top5_rate": 0.0,
+        "top10_rate": 0.0
+      },
+      "5_KinomeFlow_Coloc_T1+": {
+        "n_pairs": 54,
+        "covered_pairs": 53,
+        "full_auroc": 0.7285,
+        "full_auprc": 0.0143,
+        "bal_median_auroc": 0.7308,
+        "bal_median_auprc": 0.7053,
+        "median_rank": 63.5,
+        "top5_rate": 0.0,
+        "top10_rate": 0.0185
+      },
+      "6_Hybrid_Curated+KF": {
+        "n_pairs": 54,
+        "covered_pairs": 53,
+        "full_auroc": 0.7303,
+        "full_auprc": 0.0151,
+        "bal_median_auroc": 0.7334,
+        "bal_median_auprc": 0.7146,
+        "median_rank": 62.0,
+        "top5_rate": 0.0,
+        "top10_rate": 0.0
+      }
+    },
+    "WellStudied_Kinases": {
+      "1_Curated_PSP_OmniPath": {
+        "n_pairs": 96,
+        "covered_pairs": 76,
+        "full_auroc": 0.7763,
+        "full_auprc": 0.2002,
+        "bal_median_auroc": 0.7771,
+        "bal_median_auprc": 0.8235,
+        "median_rank": 9.0,
+        "top5_rate": 0.4583,
+        "top10_rate": 0.5417
+      },
+      "2_AFK_Raw_AllTiers": {
+        "n_pairs": 96,
+        "covered_pairs": 96,
+        "full_auroc": 0.8055,
+        "full_auprc": 0.1248,
+        "bal_median_auroc": 0.8064,
+        "bal_median_auprc": 0.8628,
+        "median_rank": 10.0,
+        "top5_rate": 0.3958,
+        "top10_rate": 0.5104
+      },
+      "5_KinomeFlow_Coloc_T1+": {
+        "n_pairs": 96,
+        "covered_pairs": 96,
+        "full_auroc": 0.7777,
+        "full_auprc": 0.1369,
+        "bal_median_auroc": 0.7786,
+        "bal_median_auprc": 0.848,
+        "median_rank": 11.5,
+        "top5_rate": 0.4167,
+        "top10_rate": 0.5
+      },
+      "6_Hybrid_Curated+KF": {
+        "n_pairs": 96,
+        "covered_pairs": 96,
+        "full_auroc": 0.7868,
+        "full_auprc": 0.0564,
+        "bal_median_auroc": 0.7883,
+        "bal_median_auprc": 0.8409,
+        "median_rank": 17.5,
+        "top5_rate": 0.2292,
+        "top10_rate": 0.3542
+      }
+    }
+  },
+  "full_kinome_hybrid": {
+    "1_Curated_PSP_OmniPath": {
+      "n_pairs": 184,
+      "covered_pairs": 78,
+      "full_auroc": 0.6465,
+      "full_auprc": 0.0552,
+      "bal_median_auroc": 0.6466,
+      "bal_median_auprc": 0.6653,
+      "median_rank": 194.5,
+      "top5_rate": 0.25,
+      "top10_rate": 0.288
+    },
+    "6_Hybrid_Curated+KF": {
+      "n_pairs": 184,
+      "covered_pairs": 149,
+      "full_auroc": 0.7189,
+      "full_auprc": 0.0277,
+      "bal_median_auroc": 0.7187,
+      "bal_median_auprc": 0.7479,
+      "median_rank": 61.0,
+      "top5_rate": 0.1196,
+      "top10_rate": 0.1848
+    }
+  }
+}
